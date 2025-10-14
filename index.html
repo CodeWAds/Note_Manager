@@ -1,12 +1,23 @@
 <!DOCTYPE html>
-<html>
-<head>
-    <meta charset="UTF-8">
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
     <title>Менеджер заметок</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <h1>Менеджер заметок</h1>
-    
-</body>
+  </head>
+  <body>
+    <h1>📝 Менеджер заметок</h1>
+
+    <form id="noteForm">
+      <input type="text" id="title" placeholder="Заголовок" required />
+      <textarea
+        id="content"
+        placeholder="Текст заметки..."
+        rows="4"
+        required
+      ></textarea>
+      <button type="submit">Добавить заметку</button>
+    </form>
+
+    <div id="notes"></div>
+  </body>
 </html>
